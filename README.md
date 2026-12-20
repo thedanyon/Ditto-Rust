@@ -50,3 +50,6 @@ Push this repo to GitHub — `.github/workflows/build.yml` automatically compile
 
 ## Keeping Your Existing Ditto History
 Close original Ditto before installing/launching Ditto-RS (so both don't fight over `Ctrl + ~`). Ditto-RS automatically opens your existing `Ditto.db` in place—nothing is deleted or converted.
+
+## Inspired from
+https://github.com/sabrogden/Ditto
