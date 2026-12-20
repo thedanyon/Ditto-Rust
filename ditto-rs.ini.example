@@ -1,0 +1,14 @@
+# Ditto-RS Configuration (rename to ditto-rs.ini next to DittoRS.exe)
+# Leave db_path empty to auto-detect your existing Ditto.db (%APPDATA%\Ditto\Ditto.db or portable Ditto.db)
+db_path=
+theme=NeonPurple
+# Available themes: NeonPurple, DarkerDitto, Nord, Classic
+max_clips=5000
+max_clip_size_mb=16
+page_size=200
+move_to_top_on_paste=true
+window_width=480
+window_height=420
+# Global hotkey modifiers: CTRL, ALT, SHIFT, WIN (plus key name like TILDE, V, D, SPACE, F1..F12)
+hotkey_mods=CTRL
+hotkey_key=TILDE
